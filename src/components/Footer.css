@@ -1,0 +1,18 @@
+.footer {
+  text-align: center;
+  padding: 2em 1em;
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px) saturate(180%);
+  color: #ccc;
+}
+
+.footer p {
+  margin: 0.3em 0;
+  text-align: center;
+}
+.footer .tagline {
+  color: var(--button);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

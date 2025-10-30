@@ -1,0 +1,31 @@
+
+.s-card{
+    
+    flex: 1 1 500px;
+    margin: 20px;
+    border: 1px solid var(--button);
+    border-radius: 40px;
+      padding: 1em 0em;
+      z-index: 1000;
+}
+.s-pic{
+    width: 200px;
+    min-width: 100%;
+}
+.s-card h1{
+    font-size: 7rem;
+    text-align: center;
+    text-align: center;
+   color: var(--button);
+}
+.s-card h3{
+    font-size: 2rem;text-align: center;
+    padding: 1em 0; color: #ffff;
+}
+.s-card p{
+    width: inherit;
+    text-align: center;
+}
+.s-pic{
+    border-radius: 40px;
+}

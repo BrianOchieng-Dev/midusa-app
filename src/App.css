@@ -1,0 +1,210 @@
+
+
+/* ===============================
+   HERO SECTION
+=================================*/
+.hero-text {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--apple-text);
+  padding: 8em 1.5em 2em;
+  height: auto;
+}
+
+.hero-span span {
+  margin: 0 10px;
+  border: 1px solid var(--button);
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.hero-span span:hover {
+  background-color: var(--button);
+  color: var(--container-card);
+}
+
+.hero-text h1 {
+  font-size: 5rem;
+  font-weight: 600;
+  color: var(--container-card);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.h1-span {
+  color: var(--primary);
+  font-size: inherit;
+}
+
+.btn {
+  margin: 2.5em 0;
+  border: 1px solid var(--button);
+  background: transparent;
+  color: var(--button);
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--button);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   HERO IMAGE
+=================================*/
+.hero-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2em 1em;
+}
+
+.hero-img img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 40px 40px 0 0;
+  border: 1px solid var(--button);
+  border-bottom: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
+}
+
+.hero-img img:hover {
+  transform: translateY(-5px);
+}
+
+/* ===============================
+   CONTENT SECTIONS
+=================================*/
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3em;
+  flex-wrap: wrap;
+  padding: 4em 1.5em;
+}
+
+.b-content {
+  width: 80%;
+  max-width: 900px;
+  margin: 2em auto;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.img {
+  max-width: 100%;
+}
+
+/* ===============================
+   SERVICES
+=================================*/
+#services {
+  padding: 4em 1.5em;
+}
+
+#services p {
+  text-align: center;
+  margin-top: 1em;
+  color: #ccc;
+}
+
+.card {
+    text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.s-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2em;
+  text-align: center;
+  width: 300px;
+  transition: all 0.3s ease;
+}
+.s-card p{
+    text-align: center;
+}
+.s-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--button);
+}
+
+
+/* ===============================
+   RESPONSIVENESS
+=================================*/
+@media screen and (max-width: 1024px) {
+  .hero-text h1 {
+    font-size: 4rem;
+  }
+
+  .hero-span span {
+    font-size: 0.85rem;
+  }
+
+  .content {
+    gap: 2em;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero-text {
+    padding: 6em 1em 2em;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+
+  .hero-span span {
+    display: inline-block;
+    margin: 5px 8px;
+  }
+
+  .hero-img img {
+    max-width: 95%;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+  .s-card {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 8px 18px;
+  }
+
+  .hero-img img {
+    border-radius: 25px 25px 0 0;
+  }
+}

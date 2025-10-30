@@ -1,0 +1,129 @@
+:root {
+  --button: #007aff;
+  --container-card: #fff;
+  --bg-dark: #0b0c10;
+}
+
+/* CONTACT SECTION */
+.contact {
+  background: linear-gradient(to right, #0b0c10, #10141b);
+  color: var(--container-card);
+  padding: 5em 1.5em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-container {
+  display: flex;
+  gap: 3em;
+  width: 90%;
+  max-width: 1100px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* INFO AREA */
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 0.8em;
+  color: var(--button);
+}
+
+.contact-info p {
+  color: #d0d0d0;
+  margin-bottom: 0.8em;
+  line-height: 1.6;
+}
+
+.contact-details p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.socials {
+  margin-top: 1.5em;
+}
+
+.socials a {
+  color: var(--button);
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: all 0.3s ease;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+  color: #fff;
+}
+
+/* FORM AREA */
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  backdrop-filter: blur(20px) saturate(180%);
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 2em;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.9em 1em;
+  outline: none;
+  font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #bbb;
+}
+
+.contact-form button {
+  background: var(--button);
+  border: none;
+  color: #fff;
+  padding: 0.9em;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #0056b3;
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-info {
+    margin-bottom: 2em;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+}

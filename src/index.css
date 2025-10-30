@@ -1,0 +1,50 @@
+
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "San Francisco", 
+             "Helvetica Neue", Helvetica, Arial, sans-serif;
+             text-decoration: none;
+             scroll-behavior: smooth;
+
+}
+body{
+  background-color: var(--apple-text);
+  position: relative;
+}
+:root{
+  --primary:#007AFF;
+  --button:#0A84FF;
+  --hover:#0A84FF;
+  --bg1:#F5F5F7;
+  --apple-text:#0b0c10;
+  --secondary-p:#6E6E73;
+  --container-card:#FFFFFF;
+  --shadow:rgba(0, 0, 0, 0.1);
+  --notification:#34C759;
+}
+p{
+  color: var(--secondary-p);
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  padding: 1em 0em;
+}
+span{
+  font-size: 16px;
+  font-weight: 500;
+}
+a{
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--primary);
+}
+section h2{
+  font-size: 3.5rem;
+    text-align: center;
+    padding:1em;
+    color: var(--primary);
+}
+main{
+}

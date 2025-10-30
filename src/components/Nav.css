@@ -1,0 +1,128 @@
+:root {
+  --button: #007aff; /* Apple blue */
+  --container-card: #ffffff;
+  --notification: #0056b3;
+}
+
+/* NAVBAR BASE */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding: 0.8em 1.5em;
+  backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+/* LOGO */
+.logo-l {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--container-card);
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  transition: all 0.4s ease;
+}
+
+.nav-links a {
+  color: var(--container-card);
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--button);
+  transform: scale(1.05);
+}
+
+#active {
+  color: #fff;
+  background-color: var(--button);
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+#active:hover {
+  background-color: var(--notification);
+}
+
+/* MOBILE MENU ICON */
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  color: var(--container-card);
+  cursor: pointer;
+  z-index: 110;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 850px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 65%;
+    flex-direction: column;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(25px);
+    transition: 0.4s ease-in-out;
+    box-shadow: -3px 0 10px rgba(0, 0, 0, 0.4);
+  }
+
+  .nav-links.open {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 1.2rem;
+    margin: 20px 0;
+  }
+}
+
+/* SMALLER SCREENS */
+@media screen and (max-width: 450px) {
+  .logo-text {
+    font-size: 1.3rem;
+  }
+
+  .logo {
+    width: 38px;
+    height: 38px;
+  }
+}
